@@ -1,0 +1,5 @@
+Je souhaiterais créer un petit logiciel exécutable qui changerait la tonalité de partitions de guitare récupérées sur le site ultimate guitar. Ce logiciel me demandera en premier lieu un lien internet. Ce lien va renvoyer vers une tablature du site Ultimate Guitar, où les paroles de la chanson sont indiquées avec des accords au-dessus de chaque phrase. Les accords sont en notation américaine. L'objectif étant que tu copies cette partition, paroles et accords dans un fichier Word, puis ensuite me demander de combien de tons je souhaiterais baisser ou augmenter cette partition.
+Il faudra ensuite, en fonction de la réponse donnée, que tu identifies les accords dans le texte, et que tu les modifies en fonction de l’augmentation ou de la baisse du nombre de tons que j’ai demandé.
+Par exemple, sur une partition où le premier accord est un La majeur, donc A majuscule en notation américaine, si je te demande de le baisser d'un ton, celui-ci se transformera en sol, et donc on passera sur un G majuscule.
+
+Challenge moi sur ce projet fonctionnellement et techniquement en me posant des questions à choix multiples.
